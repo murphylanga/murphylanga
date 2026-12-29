@@ -1,4 +1,3 @@
-<!-- Optional: Lade ein Banner (z. B. banner.jpg) ins Repo hoch oder lösche diese Zeile -->
 [![Murphy & The Ziggys – KI-Musik & AI Art](Banner.jpg)](https://murphylanga.github.io/musik/index.html)
 
 # 🎶 Murphy & The Ziggys – KI-Sound, Musikvideos & AI Art
@@ -22,10 +21,22 @@ Willkommen im Groove-Universum der **Murphy Crew**! Hier treffen KI-gestützte M
 
 ---
 
-### 🎧 Zwei Welten – ein Ziel: Kreative Freiheit
+### 🎧 Zwei Kanäle – ein Ziel: Kreative Freiheit
 
-* **🎵 Musik & AI Art ([Murphy & The Ziggys](https://www.youtube.com/channel/UCla1q0syYRQ6v1VNmnwTpxw))**
-  Eigene Songs, Musikvideos, visuelle Experimente und komplette Konzeptalben. Alle Tracks und Infos findest du gebündelt auf unserer [**offiziellen Musik-Landingpage**](https://murphylanga.github.io/musik/).
+- **🎵 Musik & AI Art ([Murphy & The Ziggys](https://www.youtube.com/channel/UCla1q0syYRQ6v1VNmnwTpxw))**  
+  Eigene Songs, Musikvideos, visuelle Experimente und komplette Konzeptalben. Alle Tracks und Infos findest du gebündelt auf unserer [**offiziellen Musik-Landingpage**](https://murphylanga.github.io/musik/index.html).
 
-* **🛠️ Workflows & Tutorials ([Murphylanga – AI Art & Tutorials](https://www.youtube.com/@murphylanga))**
-  Für alle, die selbst einsteigen wollen: Kostenlose [**ComfyUI-Workflows**](https://github.com/murphylanga/Murphy-Crew-ComfyUI-Workflows) (SDXL, Flux, Video-Pipelines), Sounddesign und kreative Prozesse.
+- **📺 Tutorials & Wissen ([Murphylanga – AI Art & Tutorials](https://www.youtube.com/@murphylanga))**  
+  Erklärvideos, Walkthroughs und Deep-Dives rund um KI-Tools, Sounddesign, Video-Pipelines und kreative Prozesse.
+
+---
+
+### 🧩 Kostenlose ComfyUI-Workflows
+
+Du möchtest unsere Setups direkt selbst ausprobieren? In unserem öffentlichen **Workflow-Archiv** stellen wir unsere ComfyUI-Workflows (u. a. SDXL, Flux, MiniMax & Video-Pipelines) kostenlos für alle bereit – einfach herunterladen und direkt in ComfyUI ziehen.
+
+<p align="left">
+  <a href="https://github.com/murphylanga/Murphy-Crew-ComfyUI-Workflows">
+    <img src="https://img.shields.io/badge/📂_ComfyUI_Workflows-Zum_Workflow--Archiv-2ea44f?style=for-the-badge" alt="ComfyUI Workflow-Archiv" />
+  </a>
+</p>
