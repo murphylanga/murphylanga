@@ -1,5 +1,5 @@
 <!-- Optional: Lade ein Banner (z. B. banner.jpg) ins Repo hoch oder lösche diese Zeile -->
-<[![Murphy & The Ziggys – KI-Musik & AI Art](banner.jpg)](https://murphylanga.github.io/musik/)>
+<[![Murphy & The Ziggys – KI-Musik & AI Art](banner.jpg)](https://murphylanga.github.io/musik/index.html)>
 
 # 🎶 Murphy & The Ziggys – KI-Sound, Musikvideos & AI Art
 
