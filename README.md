@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇩🇪 Deutsch](./README.md) | 🇬🇧 **English**
+[🇩🇪 Deutsch](./README.de.md) | 🇬🇧 **English**
 
 [![Murphy Crew – ComfyUI Workflows & AI Music](Banner.jpg)](https://murphylanga.github.io/musik/index.html)
 
